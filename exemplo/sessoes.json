@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-11",
+      "minutes": 8,
+      "ease": 6,
+      "symptoms": [
+        "cough"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "minutes": 10,
+      "ease": 7,
+      "symptoms": [
+        "fatigue"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "minutes": 10,
+      "ease": 8,
+      "symptoms": [
+        "none"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "minutes": 12,
+      "ease": 8,
+      "symptoms": [
+        "none"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "minutes": 6,
+      "ease": 8,
+      "symptoms": [
+        "none"
+      ]
+    }
+  ]
+}
