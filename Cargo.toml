@@ -1,0 +1,8 @@
+[package]
+name = "ara1127"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1127 Breathing Diary — local, trilingual EN/PT/ES, zero crates"
+license = "MIT"
+
+[dependencies]
